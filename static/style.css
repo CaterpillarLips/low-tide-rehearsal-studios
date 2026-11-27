@@ -1,22 +1,27 @@
-.btn {
-  background-color: #3b2657;
-  color: #ffffff;
-  border: none;
+.button {
+  display: inline-block;
+  width: 40%;
+  height: 50px;
+  border: 2px solid #301c3b;
   border-radius: 8px;
-  padding: 12px 24px;
-  font-size: 18px;
+  background-color: #54346b;
+  color: #ffffff;
+  font-family: inherit;
   font-weight: 600;
+  font-size: 20px;
+  text-decoration: none;
 }
 
-.book-room-btn {
-  background-color: #2f1041;
+.button:hover {
+  background-color: #301c3b;
   color: #ffffff;
-  border-radius: 8px;
-  padding: 12px 24px;
 }
 
-.book-room-btn:hover {
-  background-color: #170727;
-  color: #ffffff;
-  transform: translateY(-2px);
+.hero-image {
+  display: block;
+  width: 40%;
+  max-width: 420px;
+  height: auto;
+  margin: 10px 0 0 auto;
+  border-radius: 12px;
 }

@@ -20,15 +20,23 @@
       <h1 class="fw-bold">--- Practice rooms for hire ---</h1>
       <div class="row align-items-center">
         <div class="col-12 col-md-7">
-          <p class="lead"><br>We have three rehearsal rooms of different<br>sizes. Drum kits, amplifiers and microphones<br>are available to hire with the room booking.
+          <p class="lead">
+            <br>We have three rehearsal rooms of different<br>sizes. Drum kits, amplifiers and microphones<br>are available to hire with the room booking.
             <br><br>Open every day: 10:00 - 23:00
             <br>Closed on bank holidays in England and Wales</p>
-        </div>
-          <a href="{{ url_for('booking') }}" class="btn book-room-btn">
-            Book a room
+          </p>
+
+          <a href="{{ url_for('booking') }}" class="button">
+            ㅤBook a room
           </a>
-        <div class="col-12 col-md-5">
-          <img src="home-page_img.jpg" class="img-fluid rounded" alt="Violin player rehearsing in a practice room">
+        </div>
+
+      <div class="col-12 col-md-5 text-end">
+        <img
+          src="{{ url_for('static', filename='home-page_img.jpg') }}"
+          class="img-fluid rounded"
+          alt="Violin player rehearsing in a practice room"
+          >
         </div>
       </div>
     </section>

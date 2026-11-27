@@ -1,6 +1,11 @@
 from flask import Flask, render_template, request
 
-app = Flask(__name__, template_folder=".", static_folder=".", static_url_path="")
+app = Flask(
+    __name__,
+    template_folder=".",
+    static_folder="../static",
+    static_url_path="/static"
+)
 app.secret_key = "change-me-to-anything"
 
 @app.route("/")
