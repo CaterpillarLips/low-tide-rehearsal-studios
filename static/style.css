@@ -1,0 +1,22 @@
+.btn {
+  background-color: #3b2657;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.book-room-btn {
+  background-color: #2f1041;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 12px 24px;
+}
+
+.book-room-btn:hover {
+  background-color: #170727;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
