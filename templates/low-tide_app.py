@@ -37,5 +37,9 @@ def roomtwo():
 def roomthree():
     return render_template("room-three.html")
 
+@app.route("/bookingform")
+def bookingform():
+    return render_template("bookingform.html")
+
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5000, debug=True)

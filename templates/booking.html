@@ -16,7 +16,11 @@
     <div class="row">
   <div class="col">
     <section class="card" style="max-width: 320px">
-      <img src="..." class="card-img-top" alt="...">
+      <img
+        src="{{ url_for('static', filename='room-one_img.jpg') }}"
+        class="img-fluid rounded"
+        alt="Image of what room one looks like"
+        >
       <div class="card-body">
         <h4 class="card-title">Room one</h4>
         <p class="card-text">Small sized room.</p>
@@ -26,7 +30,11 @@
   </div>
   <div class="col">
     <section class="card" style="max-width: 320px">
-      <img src="..." class="card-img-top" alt="...">
+      <img
+        src="{{ url_for('static', filename='room-two_img.jpg') }}"
+        class="img-fluid rounded"
+        alt="Image of what room two looks like"
+        >
       <div class="card-body">
         <h4 class="card-title">Room two</h4>
         <p class="card-text">Medium sized room.</p>
@@ -36,7 +44,11 @@
   </div>
   <div class="col">
     <section class="card" style="max-width: 320px">
-      <img src="..." class="card-img-top" alt="...">
+      <img
+        src="{{ url_for('static', filename='room-three_img.jpg') }}"
+        class="img-fluid rounded"
+        alt="Image of what room three looks like"
+        >
       <div class="card-body">
         <h4 class="card-title">Room three</h4>
         <p class="card-text">Large sized room.</p>
