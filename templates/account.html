@@ -11,6 +11,22 @@
 
   <main class="container py-5">
     <h1>Account</h1>
+    <h2>Sign up or log in</h2>
+    <p>You need to be logged in to make a booking</p>
+
+    <form action="/action_page.php">
+      <label for="fname">First name: </label>
+      <input type="text" id="fname" name="fname"><br><br>
+      <label for="lname">Last name: </label>
+      <input type="text" id="lname" name="lname"><br><br>
+      <div class="form-field">
+        <label for="fieldText" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="fieldText" placeholder="name@example.com">
+        <div class="form-text">
+          We will never share your email with anyone else.
+        </div>
+      </div>
+    </form>
   </main>
 
   <script src="{{ url_for('static', filename='bootstrap.bundle.min.js') }}"></script>

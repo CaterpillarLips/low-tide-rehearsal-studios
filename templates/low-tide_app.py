@@ -25,5 +25,17 @@ def booking():
     rooms = ["Room1", "Room2", "Room3"]
     return render_template("booking.html", rooms=rooms)
 
+@app.route("/room-one")
+def roomone():
+    return render_template("room-one.html")
+
+@app.route("/room-two")
+def roomtwo():
+    return render_template("room-two.html")
+
+@app.route("/room-three")
+def roomthree():
+    return render_template("room-three.html")
+
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5000, debug=True)
